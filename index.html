@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Today's answers</title>
+<link rel="icon" href="data:,">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: light-dark(#fff, #121314);
+    --ink: light-dark(#17191a, #eceeef);
+    --soft: light-dark(#63696d, #979da1);
+    --line: light-dark(#e3e6e7, #2a2d2f);
+    /* Connections' own colours, easiest group to hardest */
+    --g0: #f5dc68; --g1: #a4c561; --g2: #b0c4ee; --g3: #bb85c5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0 auto; max-width: 660px; padding: 56px 24px 72px;
+    background: var(--bg); color: var(--ink);
+    font: 16px/1.5 system-ui, sans-serif;
+  }
+  h1 { margin: 0 0 28px; font-size: 28px; font-weight: 650; letter-spacing: -.02em; line-height: 1.2; }
+  h2 { display: inline; margin: 0; font-size: 16px; font-weight: 650; }
+  p { margin: 0; }
+  .soft { color: var(--soft); font-size: 14px; }
+
+  .game { border-top: 1px solid var(--line); }
+  .game > summary { display: flex; align-items: baseline; gap: 10px; padding: 16px 0; }
+  .game > summary .soft { margin-left: auto; font-variant-numeric: tabular-nums; }
+  .body { padding: 2px 0 28px; }
+  summary { cursor: pointer; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
+
+  .big { font-size: 40px; font-weight: 650; line-height: 1.15; letter-spacing: -.02em; overflow-wrap: anywhere; }
+  .wordle { text-transform: uppercase; letter-spacing: .1em; }
+  .note { margin-top: 8px; }
+
+  .group { display: grid; grid-template-columns: 10px 1fr; column-gap: 14px; }
+  .group + .group { margin-top: 14px; }
+  .group i { border-radius: 2px; }
+  .group b { font-weight: 600; }
+
+  ol { margin: 0; padding: 0; list-style: none; }
+  li + li { margin-top: 20px; }
+  .top { font-size: 20px; font-weight: 650; line-height: 1.35; overflow-wrap: anywhere; }
+  .more > summary { display: inline-block; padding: 4px 0; color: var(--soft); font-size: 14px;
+    text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 4px; }
+  .more > summary:hover { color: var(--ink); text-decoration-color: currentColor; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 6px 0 4px; font-size: 15px; }
+  dt { color: var(--soft); }
+  dd { margin: 0; }
+  @media (max-width: 480px) { body { padding: 32px 18px 48px; } .big { font-size: 34px; } }
+</style>
+</head>
+<body>
+<h1 id="date">Today</h1>
+<main id="games"><p class="soft">Looking up today's answers…</p></main>
+<script>
+const POLL = 5 * 60 * 1000;
+const NAMES = { wordle: 'Wordle', connections: 'Connections', spotle: 'Spotle', krillion: 'Krillion' };
+
+// Small element builder. Text always goes in as text, never as HTML.
+const el = (tag, cls, ...kids) => {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  n.append(...kids.filter(k => k != null));
+  return n;
+};
+const day = (iso, opts) => new Date(iso + 'T12:00').toLocaleDateString('en-GB', opts);
+
+const draw = {
+  wordle: g => [el('p', 'big wordle', g.answer)],
+  connections: g => g.groups.map((x, i) => {
+    const bar = el('i');
+    bar.style.background = `var(--g${i})`;
+    return el('div', 'group', bar, el('div', '', el('b', '', x.title), el('p', '', x.cards.join(', '))));
+  }),
+  spotle: g => [
+    el('p', 'big', g.answer),
+    g.disputed.length ? el('p', 'soft note', `Sites disagree. Also listed: ${g.disputed.join(', ')}.`)
+      : g.provisional ? el('p', 'soft note', `Only ${g.sources[0]} has posted so far.`) : null,
+  ],
+  krillion: g => [el('ol', '', ...g.questions.map(q => el('li', '',
+    el('p', 'soft', q.prompt),
+    el('p', 'top', q.top),
+    extras(q))))],
+};
+
+function extras(q) {
+  const rows = [['Deep cuts', q.deep], ['Rares', q.rare]].filter(([, list]) => list.length);
+  if (!rows.length) return null;
+  const d = el('details', 'more', el('summary', '', 'Rares & deep cuts'),
+    el('dl', '', ...rows.flatMap(([name, list]) => [el('dt', '', name), el('dd', '', list.join(', '))])));
+  d.dataset.q = q.prompt;
+  return d;
+}
+
+const missing = {
+  pending: 'Not posted yet. It will appear here once it is.',
+  error: "Couldn't reach the source. Trying again shortly.",
+};
+
+// Collapsed games stay collapsed, so you can hide one you haven't played.
+const closed = new Set(JSON.parse(localStorage.getItem('closed') ?? '[]'));
+
+function section(id, g, date) {
+  const label = [g.number && `#${g.number}`, g.date !== date && day(g.date, { day: 'numeric', month: 'short' })];
+  const d = el('details', 'game',
+    el('summary', '', el('h2', '', NAMES[id]), el('span', 'soft', label.filter(Boolean).join(' · '))),
+    el('div', 'body', ...(g.status === 'ready' ? draw[id](g) : [el('p', 'soft', missing[g.status])])));
+  d.open = !closed.has(id);
+  d.addEventListener('toggle', () => {
+    d.open ? closed.delete(id) : closed.add(id);
+    localStorage.setItem('closed', JSON.stringify([...closed]));
+  });
+  return d;
+}
+
+let shown = '';
+async function refresh() {
+  let data;
+  try { data = await (await fetch('today.json', { cache: 'no-cache' })).json(); }
+  catch {
+    if (!shown) document.querySelector('#games').replaceChildren(
+      el('p', 'soft', "Couldn't load the answers. Trying again shortly."));
+    return;
+  }
+  for (const g of Object.values(data.games)) delete g.checked;
+  const next = JSON.stringify(data);
+  if (next === shown) return; // nothing new, leave the page alone
+  shown = next;
+
+  const open = new Set([...document.querySelectorAll('.more[open]')].map(d => d.dataset.q));
+  document.querySelector('#date').textContent =
+    day(data.date, { weekday: 'long', day: 'numeric', month: 'long' });
+  document.querySelector('#games').replaceChildren(
+    ...Object.keys(NAMES).map(id => section(id, data.games[id], data.date)));
+  for (const d of document.querySelectorAll('.more')) d.open = open.has(d.dataset.q);
+}
+
+refresh();
+setInterval(refresh, POLL);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
+</script>
+</body>
+</html>
