@@ -1,73 +1,64 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "games": {
     "wordle": {
       "status": "ready",
-      "number": 2014,
-      "answer": "abode",
+      "number": 2015,
+      "answer": "swift",
       "sources": [
         "nytimes.com"
       ],
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     "connections": {
       "status": "ready",
-      "number": 1292,
+      "number": 1293,
       "groups": [
         {
-          "title": "STRETCH OF TIME",
+          "title": "FAMOUSLY UNIQUE THINGS",
           "cards": [
-            "CHAPTER",
-            "PERIOD",
-            "PHASE",
-            "STAGE"
+            "DNA",
+            "FINGERPRINT",
+            "ZEBRA STRIPES",
+            "❄️"
           ]
         },
         {
-          "title": "THINGS CALCULATED IN GEOMETRY",
+          "title": "FEEL A STRONG DESIRE (FOR)",
           "cards": [
-            "ANGLE",
-            "AREA",
-            "LENGTH",
-            "VOLUME"
+            "ACHE",
+            "LONG",
+            "YEARN",
+            "🌲"
           ]
         },
         {
-          "title": "BREADMAKING VERBS",
+          "title": "WORDS IN VERB TENSE NAMES",
           "cards": [
-            "BAKE",
-            "KNEAD",
-            "PROOF",
-            "SCORE"
+            "FUTURE",
+            "PAST",
+            "PERFECT",
+            "🎁"
           ]
         },
         {
-          "title": "ENDING IN SYNONYMS FOR \"PRUDENT\"",
+          "title": "FIRST WORDS IN U.S. STATE CAPITAL NAMES",
           "cards": [
-            "CLOCKWISE",
-            "INSPIRATIONAL",
-            "MASSAGE",
-            "ULTRASOUND"
+            "BATON",
+            "LITTLE",
+            "SAINT",
+            "🎅🏻"
           ]
         }
       ],
       "sources": [
         "nytimes.com"
       ],
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     "spotle": {
-      "status": "ready",
-      "number": 1700,
-      "answer": "Mariah Carey",
-      "sources": [
-        "wordanswer.today",
-        "fossbytes.com",
-        "ggrecon.com"
-      ],
-      "disputed": [],
-      "provisional": false,
-      "date": "2026-12-24"
+      "status": "pending",
+      "date": "2026-12-25"
     },
     "krillion": {
       "status": "ready",
