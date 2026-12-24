@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-24",
+  "games": {
+    "wordle": {
+      "status": "ready",
+      "number": 2014,
+      "answer": "abode",
+      "sources": [
+        "nytimes.com"
+      ],
+      "date": "2026-12-24"
+    },
+    "connections": {
+      "status": "ready",
+      "number": 1292,
+      "groups": [
+        {
+          "title": "STRETCH OF TIME",
+          "cards": [
+            "CHAPTER",
+            "PERIOD",
+            "PHASE",
+            "STAGE"
+          ]
+        },
+        {
+          "title": "THINGS CALCULATED IN GEOMETRY",
+          "cards": [
+            "ANGLE",
+            "AREA",
+            "LENGTH",
+            "VOLUME"
+          ]
+        },
+        {
+          "title": "BREADMAKING VERBS",
+          "cards": [
+            "BAKE",
+            "KNEAD",
+            "PROOF",
+            "SCORE"
+          ]
+        },
+        {
+          "title": "ENDING IN SYNONYMS FOR \"PRUDENT\"",
+          "cards": [
+            "CLOCKWISE",
+            "INSPIRATIONAL",
+            "MASSAGE",
+            "ULTRASOUND"
+          ]
+        }
+      ],
+      "sources": [
+        "nytimes.com"
+      ],
+      "date": "2026-12-24"
+    },
+    "spotle": {
+      "status": "pending",
+      "date": "2026-12-24"
+    },
+    "krillion": {
+      "status": "ready",
+      "number": 161,
+      "questions": [
+        {
+          "prompt": "Name a Christmas song or carol",
+          "top": "A Pukeko in a Ponga Tree",
+          "deep": [
+            "‘Tis the Season to Be Silly",
+            "(It’s Always) December in My Dreams",
+            "12 Bars of Christmas",
+            "A Celebration of Christmas"
+          ],
+          "rare": [
+            "2000 Miles",
+            "25 Days of Christmas",
+            "All Is Well",
+            "Christmas Lights"
+          ]
+        },
+        {
+          "prompt": "Name something you trim",
+          "top": "Giraffe’s hooves",
+          "deep": [
+            "360 waves",
+            "Ackee tree",
+            "Cigar filler",
+            "Sugarberry"
+          ],
+          "rare": [
+            "Acrylic nails",
+            "Bamboo shoots",
+            "Grapevine",
+            "Ribbon"
+          ]
+        },
+        {
+          "prompt": "Name a country that has a coastline and isn’t an island nation",
+          "top": "Gambia",
+          "deep": [
+            "Benin",
+            "Kuwait",
+            "Slovenia",
+            "Suriname"
+          ],
+          "rare": [
+            "Albania",
+            "Bangladesh",
+            "Eritrea",
+            "Lebanon"
+          ]
+        },
+        {
+          "prompt": "Name a kind of bar (any meaning, like a chocolate bar or a salad bar)",
+          "top": "Idaho Spud",
+          "deep": [
+            "180 Nutrition bar",
+            "Bookshop bar",
+            "Fondue bar",
+            "Pumpkin pie bar"
+          ],
+          "rare": [
+            "American bar",
+            "Bar and grill",
+            "Grain bar",
+            "Menu bar"
+          ]
+        },
+        {
+          "prompt": "Name a TV show where the main character is female (1,000+ IMDb votes)",
+          "top": "Rosemary & Thyme",
+          "deep": [
+            "18 Again",
+            "A Little Late with Lilly Singh",
+            "Into the Dark",
+            "Playing Gracie Darling"
+          ],
+          "rare": [
+            "10 Things I Hate About You",
+            "Alice in Borderland",
+            "Cunk on Earth",
+            "Every Year After"
+          ]
+        },
+        {
+          "prompt": "Name a word for someone in a particular age group (like toddler)",
+          "top": "Hobbledehoy",
+          "deep": [
+            "60s baby",
+            "Adultoid",
+            "Chicklet",
+            "Eager Beaver"
+          ],
+          "rare": [
+            "2000s baby",
+            "Ancient",
+            "Elementary schooler",
+            "Juvenile"
+          ]
+        },
+        {
+          "prompt": "Name something animals can do that people can’t (natural abilities, like breathing underwater)",
+          "top": "Be born pregnant",
+          "deep": [
+            "Abort a litter of the wrong sex",
+            "Be in two stages of sleep at once",
+            "Flatten their body",
+            "Hide their scent"
+          ],
+          "rare": [
+            "Bleed blue",
+            "Clone themselves",
+            "Explode",
+            "Sense a tsunami coming"
+          ]
+        }
+      ],
+      "sources": [
+        "beebom.com"
+      ],
+      "date": "2026-12-23"
+    }
+  }
+}
