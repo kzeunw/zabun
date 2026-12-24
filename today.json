@@ -57,130 +57,139 @@
       "date": "2026-12-24"
     },
     "spotle": {
-      "status": "pending",
+      "status": "ready",
+      "number": 1700,
+      "answer": "Mariah Carey",
+      "sources": [
+        "wordanswer.today",
+        "fossbytes.com",
+        "ggrecon.com"
+      ],
+      "disputed": [],
+      "provisional": false,
       "date": "2026-12-24"
     },
     "krillion": {
       "status": "ready",
-      "number": 161,
+      "number": 162,
       "questions": [
         {
-          "prompt": "Name a Christmas song or carol",
-          "top": "A Pukeko in a Ponga Tree",
+          "prompt": "Name a chewy candy",
+          "top": "Modjeska",
           "deep": [
-            "‘Tis the Season to Be Silly",
-            "(It’s Always) December in My Dreams",
-            "12 Bars of Christmas",
-            "A Celebration of Christmas"
+            "007 Bubble Gum",
+            "Atomik",
+            "Elah Toffee",
+            "M&S Toffee Pecan bar"
           ],
           "rare": [
-            "2000 Miles",
-            "25 Days of Christmas",
-            "All Is Well",
-            "Christmas Lights"
+            "3 Musketeers",
+            "Candy corn",
+            "Fruittella",
+            "Orange slices"
           ]
         },
         {
-          "prompt": "Name something you trim",
-          "top": "Giraffe’s hooves",
+          "prompt": "Name a sport that ends in -ing",
+          "top": "Worm charming",
           "deep": [
-            "360 waves",
-            "Ackee tree",
-            "Cigar filler",
-            "Sugarberry"
+            "3D shooting",
+            "Afro dancing",
+            "Farm fencing",
+            "Japanese kickboxing"
           ],
           "rare": [
-            "Acrylic nails",
-            "Bamboo shoots",
-            "Grapevine",
-            "Ribbon"
+            "Aerobatic flying",
+            "Crawfishing",
+            "Juggling",
+            "Off-roading"
           ]
         },
         {
-          "prompt": "Name a country that has a coastline and isn’t an island nation",
-          "top": "Gambia",
+          "prompt": "Name a room or area in a hospital",
+          "top": "Operating amphitheater",
           "deep": [
-            "Benin",
-            "Kuwait",
-            "Slovenia",
-            "Suriname"
+            "72-hour observation ward",
+            "Clock tower",
+            "ENT theatre",
+            "Generator room"
           ],
           "rare": [
-            "Albania",
-            "Bangladesh",
-            "Eritrea",
-            "Lebanon"
+            "Access ramp",
+            "Coma unit",
+            "Entrance",
+            "Optical shop"
           ]
         },
         {
-          "prompt": "Name a kind of bar (any meaning, like a chocolate bar or a salad bar)",
-          "top": "Idaho Spud",
+          "prompt": "Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",
+          "top": "Leland Turbo",
           "deep": [
-            "180 Nutrition bar",
-            "Bookshop bar",
-            "Fondue bar",
-            "Pumpkin pie bar"
+            "‘Spider’ Webb",
+            "Aaron Korey",
+            "Daredevil",
+            "Lee Thomas"
           ],
           "rare": [
-            "American bar",
-            "Bar and grill",
-            "Grain bar",
-            "Menu bar"
+            "Agent Smith",
+            "Devdas Mukherjee",
+            "Fran Lockwood",
+            "Kiruba"
           ]
         },
         {
-          "prompt": "Name a TV show where the main character is female (1,000+ IMDb votes)",
-          "top": "Rosemary & Thyme",
+          "prompt": "Name something you apply with a brush",
+          "top": "Pollen",
           "deep": [
-            "18 Again",
-            "A Little Late with Lilly Singh",
-            "Into the Dark",
-            "Playing Gracie Darling"
+            "Accordion wax",
+            "Distemper",
+            "Luster",
+            "Saffron"
           ],
           "rare": [
-            "10 Things I Hate About You",
-            "Alice in Borderland",
-            "Cunk on Earth",
-            "Every Year After"
+            "Batter",
+            "Beeswax",
+            "Glitter",
+            "Henna"
           ]
         },
         {
-          "prompt": "Name a word for someone in a particular age group (like toddler)",
-          "top": "Hobbledehoy",
+          "prompt": "Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",
+          "top": "Ono",
           "deep": [
-            "60s baby",
-            "Adultoid",
-            "Chicklet",
-            "Eager Beaver"
+            "Abhaya",
+            "Caruba",
+            "Jorkeam",
+            "Kalinga"
           ],
           "rare": [
-            "2000s baby",
-            "Ancient",
-            "Elementary schooler",
-            "Juvenile"
+            "Africa",
+            "Cyprus",
+            "Hastinapura",
+            "Manasseh"
           ]
         },
         {
-          "prompt": "Name something animals can do that people can’t (natural abilities, like breathing underwater)",
-          "top": "Be born pregnant",
+          "prompt": "Name a job where you visit people’s homes to provide a service",
+          "top": "Knocker-upper",
           "deep": [
-            "Abort a litter of the wrong sex",
-            "Be in two stages of sleep at once",
-            "Flatten their body",
-            "Hide their scent"
+            "11+ tutor",
+            "Art dealer",
+            "Bagpiper",
+            "Care navigator"
           ],
           "rare": [
-            "Bleed blue",
-            "Clone themselves",
-            "Explode",
-            "Sense a tsunami coming"
+            "Accountant",
+            "Babyproofer",
+            "Door repairer",
+            "Home stager"
           ]
         }
       ],
       "sources": [
         "beebom.com"
       ],
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     }
   }
 }
