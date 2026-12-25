@@ -57,130 +57,186 @@
       "date": "2026-12-25"
     },
     "spotle": {
-      "status": "pending",
+      "status": "ready",
+      "number": 1701,
+      "answer": "Bing Crosby",
+      "sources": [
+        "wordanswer.today",
+        "ggrecon.com"
+      ],
+      "disputed": [],
+      "provisional": false,
       "date": "2026-12-25"
     },
     "krillion": {
       "status": "ready",
-      "number": 162,
+      "number": 163,
       "questions": [
         {
-          "prompt": "Name a chewy candy",
-          "top": "Modjeska",
+          "prompt": "Name a Christmas film",
+          "top": "Three Wishes for Cinderella",
           "deep": [
-            "007 Bubble Gum",
-            "Atomik",
-            "Elah Toffee",
-            "M&S Toffee Pecan bar"
+            "‘Twas the Night (2023)",
+            "‘Twas the Night Before Christmas (1977)",
+            "00K9: Operation Christmas",
+            "12 Baes of Christmas"
           ],
           "rare": [
-            "3 Musketeers",
-            "Candy corn",
-            "Fruittella",
-            "Orange slices"
+            "A Boy Called Christmas",
+            "A Christmas Carol (1984)",
+            "A Christmas Prince",
+            "A Christmas Tale"
           ]
         },
         {
-          "prompt": "Name a sport that ends in -ing",
-          "top": "Worm charming",
+          "prompt": "Name an app with red in its icon",
+          "top": "Churchill Solitaire",
           "deep": [
-            "3D shooting",
-            "Afro dancing",
-            "Farm fencing",
-            "Japanese kickboxing"
+            "‘Proto’ for Figma",
+            "Claude and+",
+            "(Not Boring) Weather",
+            "(Modell-)Bahn-Kiosk",
+            "#1 Heart Rate Monitor Pro"
           ],
           "rare": [
-            "Aerobatic flying",
-            "Crawfishing",
-            "Juggling",
-            "Off-roading"
+            "AdBlock",
+            "Adblock Plus",
+            "Adobe Creative Cloud",
+            "Adobe Express",
+            "Airbnb",
+            "Among Us!",
+            "Angry Birds 2"
           ]
         },
         {
-          "prompt": "Name a room or area in a hospital",
-          "top": "Operating amphitheater",
+          "prompt": "Name a sea, gulf or bay",
+          "top": "Useless Bay",
           "deep": [
-            "72-hour observation ward",
-            "Clock tower",
-            "ENT theatre",
-            "Generator room"
+            "5-ya Zavod",
+            "68 Bay",
+            "8-y Uchastok Bay",
+            "A Barra",
+            "A Caletta di i Saparedi",
+            "A Calvella",
+            "A Jabal bay"
           ],
           "rare": [
-            "Access ramp",
-            "Coma unit",
-            "Entrance",
-            "Optical shop"
+            "Acapulco Bay",
+            "Adventure Bay",
+            "Alaska Bay",
+            "Alexandria Bay",
+            "Andaman Sea",
+            "Aral Sea",
+            "Barents Sea"
           ]
         },
         {
-          "prompt": "Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",
-          "top": "Leland Turbo",
+          "prompt": "Name a food or drink served at Christmas (as part of an established cultural tradition)",
+          "top": "Smoking bishop",
           "deep": [
-            "‘Spider’ Webb",
-            "Aaron Korey",
-            "Daredevil",
-            "Lee Thomas"
+            "7UP cake",
+            "Aachener Printen",
+            "Aad maas",
+            "Aalsterse vla",
+            "Aasmi",
+            "Aattolohko",
+            "Abacha",
+            "Abadejo"
           ],
           "rare": [
-            "Agent Smith",
-            "Devdas Mukherjee",
-            "Fran Lockwood",
-            "Kiruba"
+            "Ale",
+            "Almond macaroons",
+            "Almond Roca",
+            "Almonds",
+            "Amaretti",
+            "Ambrosia"
           ]
         },
         {
-          "prompt": "Name something you apply with a brush",
-          "top": "Pollen",
+          "prompt": "Name a type of place you pay to temporarily stay overnight",
+          "top": "Penny hang",
           "deep": [
-            "Accordion wax",
-            "Distemper",
-            "Luster",
-            "Saffron"
+            "Adults-only campsite",
+            "Adventure resort",
+            "Aérium",
+            "African American resort",
+            "Aftercare house",
+            "Agriturismo",
+            "Agrotourism house"
           ],
           "rare": [
-            "Batter",
-            "Beeswax",
-            "Glitter",
-            "Henna"
+            "Airport sleep pod",
+            "Barn",
+            "Baseball camp",
+            "Beach campsite",
+            "Beach house",
+            "Cabana"
           ]
         },
         {
-          "prompt": "Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",
-          "top": "Ono",
+          "prompt": "Name something people get removed by a doctor or dentist (no external objects)",
+          "top": "Cervical rib",
           "deep": [
-            "Abhaya",
-            "Caruba",
-            "Jorkeam",
-            "Kalinga"
+            "Axillary vein",
+            "Axis vertebra",
+            "Azygos lymph node",
+            "Azygos vein",
+            "B cells",
+            "Baby canine",
+            "Baby front tooth"
           ],
           "rare": [
-            "Africa",
-            "Cyprus",
-            "Hastinapura",
-            "Manasseh"
+            "Arm fat",
+            "Arm hair",
+            "Armpit hair",
+            "Arterial plaque",
+            "Artery",
+            "Back fat",
+            "Back hair"
           ]
         },
         {
-          "prompt": "Name a job where you visit people’s homes to provide a service",
-          "top": "Knocker-upper",
+          "prompt": "Name a country with at least two different letters from the word “snow” in its name",
+          "top": "Dominica",
           "deep": [
-            "11+ tutor",
-            "Art dealer",
-            "Bagpiper",
-            "Care navigator"
+            "Comoros",
+            "Equatorial Guinea",
+            "Eswatini",
+            "Guinea-Bissau",
+            "Kyrgyzstan",
+            "Lesotho",
+            "Marshall Islands",
+            "Micronesia",
+            "Montenegro",
+            "Naero",
+            "Republic of the Congo"
           ],
           "rare": [
-            "Accountant",
-            "Babyproofer",
-            "Door repairer",
-            "Home stager"
+            "Afghanistan",
+            "Andorra",
+            "Angola",
+            "Bangladesh",
+            "Barbados",
+            "Bosnia and Herzegovina",
+            "Botswana",
+            "Burkina Faso",
+            "Cameroon",
+            "Costa Rica",
+            "Democratic Republic of the Congo",
+            "Dominican Republic",
+            "El Salvador",
+            "Estonia",
+            "Gabon",
+            "Honduras",
+            "Ivory Coast",
+            "Jordan"
           ]
         }
       ],
       "sources": [
         "beebom.com"
       ],
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     }
   }
 }
