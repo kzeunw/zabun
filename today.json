@@ -1,72 +1,64 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "games": {
     "wordle": {
       "status": "ready",
-      "number": 2015,
-      "answer": "swift",
+      "number": 2016,
+      "answer": "react",
       "sources": [
         "nytimes.com"
       ],
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "connections": {
       "status": "ready",
-      "number": 1293,
+      "number": 1294,
       "groups": [
         {
-          "title": "FAMOUSLY UNIQUE THINGS",
+          "title": "NEGATIVE PREFIXES",
           "cards": [
-            "DNA",
-            "FINGERPRINT",
-            "ZEBRA STRIPES",
-            "❄️"
+            "ANTI",
+            "DIS",
+            "NON",
+            "UN"
           ]
         },
         {
-          "title": "FEEL A STRONG DESIRE (FOR)",
+          "title": "MOVE UP AND DOWN",
           "cards": [
-            "ACHE",
-            "LONG",
-            "YEARN",
-            "🌲"
+            "BOB",
+            "BOP",
+            "BOUNCE",
+            "NOD"
           ]
         },
         {
-          "title": "WORDS IN VERB TENSE NAMES",
+          "title": "KINDS OF JEANS",
           "cards": [
-            "FUTURE",
-            "PAST",
-            "PERFECT",
-            "🎁"
+            "BLUE",
+            "BOYFRIEND",
+            "MOM",
+            "SKINNY"
           ]
         },
         {
-          "title": "FIRST WORDS IN U.S. STATE CAPITAL NAMES",
+          "title": "UNIT OF A POTATO-BASED SNACK",
           "cards": [
-            "BATON",
-            "LITTLE",
-            "SAINT",
-            "🎅🏻"
+            "CHIP",
+            "FRY",
+            "SKIN",
+            "TOT"
           ]
         }
       ],
       "sources": [
         "nytimes.com"
       ],
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "spotle": {
-      "status": "ready",
-      "number": 1701,
-      "answer": "Bing Crosby",
-      "sources": [
-        "wordanswer.today",
-        "ggrecon.com"
-      ],
-      "disputed": [],
-      "provisional": false,
-      "date": "2026-12-25"
+      "status": "pending",
+      "date": "2026-12-26"
     },
     "krillion": {
       "status": "ready",
