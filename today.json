@@ -1,73 +1,64 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "games": {
     "wordle": {
       "status": "ready",
-      "number": 2016,
-      "answer": "react",
+      "number": 2017,
+      "answer": "guilt",
       "sources": [
         "nytimes.com"
       ],
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "connections": {
       "status": "ready",
-      "number": 1294,
+      "number": 1295,
       "groups": [
         {
-          "title": "NEGATIVE PREFIXES",
+          "title": "TOUGH SITUATION",
           "cards": [
-            "ANTI",
-            "DIS",
-            "NON",
-            "UN"
+            "FIX",
+            "JAM",
+            "PICKLE",
+            "SCRAPE"
           ]
         },
         {
-          "title": "MOVE UP AND DOWN",
+          "title": "SEEN AROUND A FIREPLACE",
           "cards": [
-            "BOB",
-            "BOP",
-            "BOUNCE",
-            "NOD"
+            "GRATE",
+            "LOG",
+            "POKER",
+            "SCREEN"
           ]
         },
         {
-          "title": "KINDS OF JEANS",
+          "title": "THINGS A DJ MIGHT DO",
           "cards": [
-            "BLUE",
-            "BOYFRIEND",
-            "MOM",
-            "SKINNY"
+            "LOOP",
+            "MIX",
+            "SAMPLE",
+            "SCRATCH"
           ]
         },
         {
-          "title": "UNIT OF A POTATO-BASED SNACK",
+          "title": "ENDING IN BINDING MATERIALS",
           "cards": [
-            "CHIP",
-            "FRY",
-            "SKIN",
-            "TOT"
+            "AMICABLE",
+            "EUROPE",
+            "HAYWIRE",
+            "RECORD"
           ]
         }
       ],
       "sources": [
         "nytimes.com"
       ],
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "spotle": {
-      "status": "ready",
-      "number": 1702,
-      "answer": "Pink Floyd",
-      "sources": [
-        "wordanswer.today",
-        "fossbytes.com",
-        "ggrecon.com"
-      ],
-      "disputed": [],
-      "provisional": false,
-      "date": "2026-12-26"
+      "status": "pending",
+      "date": "2026-12-27"
     },
     "krillion": {
       "status": "ready",
