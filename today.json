@@ -57,178 +57,197 @@
       "date": "2026-12-26"
     },
     "spotle": {
-      "status": "pending",
+      "status": "ready",
+      "number": 1702,
+      "answer": "Pink Floyd",
+      "sources": [
+        "wordanswer.today",
+        "fossbytes.com",
+        "ggrecon.com"
+      ],
+      "disputed": [],
+      "provisional": false,
       "date": "2026-12-26"
     },
     "krillion": {
       "status": "ready",
-      "number": 163,
+      "number": 164,
       "questions": [
         {
-          "prompt": "Name a Christmas film",
-          "top": "Three Wishes for Cinderella",
+          "prompt": "Name a makeup or haircare brand",
+          "top": "Tho-Radia",
           "deep": [
-            "‘Twas the Night (2023)",
-            "‘Twas the Night Before Christmas (1977)",
-            "00K9: Operation Christmas",
-            "12 Baes of Christmas"
+            "827th",
+            "87saku",
+            "88 by MEDULLA",
+            "8Grow",
+            "907 Lacquer"
           ],
           "rare": [
-            "A Boy Called Christmas",
-            "A Christmas Carol (1984)",
-            "A Christmas Prince",
-            "A Christmas Tale"
+            "Ariana Grande",
+            "Arm & Hammer",
+            "Aveda",
+            "Avène",
+            "BaByliss"
           ]
         },
         {
-          "prompt": "Name an app with red in its icon",
-          "top": "Churchill Solitaire",
+          "prompt": "Name something that has an electric version and a non-electric version",
+          "top": "Clavichord",
           "deep": [
-            "‘Proto’ for Figma",
-            "Claude and+",
-            "(Not Boring) Weather",
-            "(Modell-)Bahn-Kiosk",
-            "#1 Heart Rate Monitor Pro"
+            "3D glasses",
+            "7 Wonders",
+            "7 Wonders Duel",
+            "A cappella",
+            "A Feast for Odin"
           ],
           "rare": [
-            "AdBlock",
-            "Adblock Plus",
-            "Adobe Creative Cloud",
-            "Adobe Express",
-            "Airbnb",
-            "Among Us!",
-            "Angry Birds 2"
+            "Air fryer",
+            "Air mattress",
+            "Air pump",
+            "Air purifier",
+            "Alarm clock"
           ]
         },
         {
-          "prompt": "Name a sea, gulf or bay",
-          "top": "Useless Bay",
+          "prompt": "Name an artist or music group from outside the US with at least 500K monthly listeners on Spotify",
+          "top": "Peppa Pig",
           "deep": [
-            "5-ya Zavod",
-            "68 Bay",
-            "8-y Uchastok Bay",
-            "A Barra",
-            "A Caletta di i Saparedi",
-            "A Calvella",
-            "A Jabal bay"
+            "7 Minutoz",
+            "7 SKIES",
+            "71 Digits",
+            "730 Huncho",
+            "99 Souls"
           ],
           "rare": [
-            "Acapulco Bay",
-            "Adventure Bay",
-            "Alaska Bay",
-            "Alexandria Bay",
-            "Andaman Sea",
-            "Aral Sea",
-            "Barents Sea"
+            "21 Savage",
+            "2NE1",
+            "5 Seconds of Summer",
+            "A.R. Rahman",
+            "Akon",
+            "Alan Walker"
           ]
         },
         {
-          "prompt": "Name a food or drink served at Christmas (as part of an established cultural tradition)",
-          "top": "Smoking bishop",
+          "prompt": "Name a wild animal that lives in cities",
+          "top": "London Underground mosquito",
           "deep": [
-            "7UP cake",
-            "Aachener Printen",
-            "Aad maas",
-            "Aalsterse vla",
-            "Aasmi",
-            "Aattolohko",
-            "Abacha",
-            "Abadejo"
+            "12-spot ladybird",
+            "12-spot strider",
+            "Aardvark",
+            "Aardwolf",
+            "Barn owl"
           ],
           "rare": [
-            "Ale",
-            "Almond macaroons",
-            "Almond Roca",
-            "Almonds",
-            "Amaretti",
-            "Ambrosia"
+            "Alligator",
+            "American cockroach",
+            "American crow",
+            "American goldfinch",
+            "American robin",
+            "Badger"
           ]
         },
         {
-          "prompt": "Name a type of place you pay to temporarily stay overnight",
-          "top": "Penny hang",
+          "prompt": "Name something that’s legal in some countries and illegal in others (no violence or abuse)",
+          "top": "My Friend Cayla",
           "deep": [
-            "Adults-only campsite",
-            "Adventure resort",
-            "Aérium",
-            "African American resort",
-            "Aftercare house",
-            "Agriturismo",
-            "Agrotourism house"
+            "99 Wasiat Imam Ja’far Ash-Shadiq",
+            "9GAG",
+            "9th Company",
+            "A Big Candy",
+            "A Brief Encounter",
+            "A Brief History of China’s Trade Union Movement",
+            "A Brilliant Spectacle",
+            "A Bus Could Run You Over",
+            "A Butterfly Rests on My Heart",
+            "A Camp in the Woods"
           ],
           "rare": [
-            "Airport sleep pod",
-            "Barn",
-            "Baseball camp",
-            "Beach campsite",
-            "Beach house",
-            "Cabana"
+            "Animal circuses",
+            "Animal Farm",
+            "Animal testing",
+            "Animal testing for cosmetics",
+            "Anonymous bank accounts",
+            "Anonymous SIM card",
+            "Baby walkers",
+            "Bail bonds",
+            "Balloon releases",
+            "Barbie doll",
+            "Barbie film",
+            "Bath salts"
           ]
         },
         {
-          "prompt": "Name something people get removed by a doctor or dentist (no external objects)",
-          "top": "Cervical rib",
+          "prompt": "Name a video game franchise with at least three games",
+          "top": "Boku no Natsuyasumi",
           "deep": [
-            "Axillary vein",
-            "Axis vertebra",
-            "Azygos lymph node",
-            "Azygos vein",
-            "B cells",
-            "Baby canine",
-            "Baby front tooth"
+            "8 Ball",
+            "8-Bit Armies",
+            "80s Mania Wrestling",
+            "8CE Attorney",
+            "9th Dawn",
+            "99 Roses",
+            "A Bug’s Life",
+            "A Boy and His Blob",
+            "A Certain Magical Index",
+            "Ace Attorney",
+            "Age of Empires",
+            "Alan Wake",
+            "Alien",
+            "Amnesia",
+            "Anno",
+            "Ape Escape",
+            "ARK",
+            "Arkanoid"
           ],
           "rare": [
-            "Arm fat",
-            "Arm hair",
-            "Armpit hair",
-            "Arterial plaque",
-            "Artery",
-            "Back fat",
-            "Back hair"
+            ".hack",
+            "19XX",
+            "A Plague Tale",
+            "Ace Attorney",
+            "Ace Combat",
+            "Advance Wars",
+            "AdventureQuest",
+            "AEW",
+            "After Burner",
+            "Age of Empires",
+            "Age of War",
+            "Aladdin",
+            "Alan Wake",
+            "Alex Kidd",
+            "Alien",
+            "Alien vs. Predator",
+            "Alone in the Dark",
+            "Amnesia",
+            "Animal Jam",
+            "Anno",
+            "Ape Escape",
+            "ARK",
+            "Arkanoid",
+            "Arma"
           ]
         },
         {
-          "prompt": "Name a country with at least two different letters from the word “snow” in its name",
-          "top": "Dominica",
+          "prompt": "Name a food that’s smaller than a grape (one whole piece, not cut up)",
+          "top": "Watermeal",
           "deep": [
-            "Comoros",
-            "Equatorial Guinea",
-            "Eswatini",
-            "Guinea-Bissau",
-            "Kyrgyzstan",
-            "Lesotho",
-            "Marshall Islands",
-            "Micronesia",
-            "Montenegro",
-            "Naero",
-            "Republic of the Congo"
+            "African boxthorn berry",
+            "Afghan currant",
+            "Baby White Rice popcorn",
+            "Babylonian sugar"
           ],
           "rare": [
-            "Afghanistan",
-            "Andorra",
-            "Angola",
-            "Bangladesh",
-            "Barbados",
-            "Bosnia and Herzegovina",
-            "Botswana",
-            "Burkina Faso",
-            "Cameroon",
-            "Costa Rica",
-            "Democratic Republic of the Congo",
-            "Dominican Republic",
-            "El Salvador",
-            "Estonia",
-            "Gabon",
-            "Honduras",
-            "Ivory Coast",
-            "Jordan"
+            "Anise seed",
+            "Apple seed",
+            "Basmati rice",
+            "Bell pepper seed"
           ]
         }
       ],
       "sources": [
         "beebom.com"
       ],
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     }
   }
 }
