@@ -57,188 +57,166 @@
       "date": "2026-12-27"
     },
     "spotle": {
-      "status": "pending",
+      "status": "ready",
+      "number": 1703,
+      "answer": "Led Zeppelin",
+      "sources": [
+        "wordanswer.today",
+        "fossbytes.com",
+        "ggrecon.com"
+      ],
+      "disputed": [],
+      "provisional": false,
       "date": "2026-12-27"
     },
     "krillion": {
       "status": "ready",
-      "number": 164,
+      "number": 165,
       "questions": [
         {
-          "prompt": "Name a makeup or haircare brand",
-          "top": "Tho-Radia",
+          "prompt": "Name something that is flat and round",
+          "top": "Voyager Golden Record",
           "deep": [
-            "827th",
-            "87saku",
-            "88 by MEDULLA",
-            "8Grow",
-            "907 Lacquer"
+            "1/16 riksdaler",
+            "1/2 centavo coin of the austral",
+            "1/2 real coin of Río de la Plata",
+            "1/2 real coin of the Córdoba province",
+            "1/2 real coin of the Entre Ríos province"
           ],
           "rare": [
-            "Ariana Grande",
-            "Arm & Hammer",
-            "Aveda",
-            "Avène",
-            "BaByliss"
+            "Ancient coin",
+            "Antacid tablet",
+            "Anti-tank mine",
+            "Apple pie",
+            "Apple slice",
+            "Apple Watch charger"
           ]
         },
         {
-          "prompt": "Name something that has an electric version and a non-electric version",
-          "top": "Clavichord",
+          "prompt": "Name a sign or symptom of pregnancy",
+          "top": "Red palms",
           "deep": [
-            "3D glasses",
-            "7 Wonders",
-            "7 Wonders Duel",
-            "A cappella",
-            "A Feast for Odin"
+            "Armpit soreness",
+            "Arnoux’s sign",
+            "Aversion to touch",
+            "Baby moving on a scan",
+            "Baby on an MRI",
+            "Baby’s cells in the blood"
           ],
           "rare": [
-            "Air fryer",
-            "Air mattress",
-            "Air pump",
-            "Air purifier",
-            "Alarm clock"
+            "Abdominal separation",
+            "Acne",
+            "Amniotic sac on ultrasound",
+            "Ankle pain",
+            "Anxiety",
+            "Appetite changes"
           ]
         },
         {
-          "prompt": "Name an artist or music group from outside the US with at least 500K monthly listeners on Spotify",
-          "top": "Peppa Pig",
+          "prompt": "Name a word for a piece of something (like “slice”, single words only)",
+          "top": "Cabbage",
           "deep": [
-            "7 Minutoz",
-            "7 SKIES",
-            "71 Digits",
-            "730 Huncho",
-            "99 Souls"
+            "Ace",
+            "Acentric",
+            "Acinus",
+            "Acker",
+            "Acreage",
+            "Actinomere"
           ],
           "rare": [
-            "21 Savage",
-            "2NE1",
-            "5 Seconds of Summer",
-            "A.R. Rahman",
-            "Akon",
-            "Alan Walker"
+            "Act",
+            "Allocation",
+            "Allotment",
+            "Arc",
+            "Area",
+            "Aspect"
           ]
         },
         {
-          "prompt": "Name a wild animal that lives in cities",
-          "top": "London Underground mosquito",
+          "prompt": "Name something a social media app lets you do to someone else’s post or account (like follow it)",
+          "top": "Hide someone from your memories",
           "deep": [
-            "12-spot ladybird",
-            "12-spot strider",
-            "Aardvark",
-            "Aardwolf",
-            "Barn owl"
+            "Accept a co-host invite for an event",
+            "Accept a moderator invite",
+            "Accept a relationship request",
+            "Accept a top fan badge",
+            "Add a custom emoji pack"
           ],
           "rare": [
-            "Alligator",
-            "American cockroach",
-            "American crow",
-            "American goldfinch",
-            "American robin",
-            "Badger"
+            "Add flair",
+            "Add to a collection",
+            "Add to favorites",
+            "Add to close friends",
+            "Add to a playlist"
           ]
         },
         {
-          "prompt": "Name something that’s legal in some countries and illegal in others (no violence or abuse)",
-          "top": "My Friend Cayla",
+          "prompt": "Name a non-human character from a Disney animation or Pixar movie",
+          "top": "Ben Ali Gator",
           "deep": [
-            "99 Wasiat Imam Ja’far Ash-Shadiq",
-            "9GAG",
-            "9th Company",
-            "A Big Candy",
-            "A Brief Encounter",
-            "A Brief History of China’s Trade Union Movement",
-            "A Brilliant Spectacle",
-            "A Bus Could Run You Over",
-            "A Butterfly Rests on My Heart",
-            "A Camp in the Woods"
+            "Aaron Clocker",
+            "Abel Martin",
+            "Abercrombie",
+            "Abigail Gabble",
+            "Abominable Snowman (Donald on Ice)"
           ],
           "rare": [
-            "Animal circuses",
-            "Animal Farm",
-            "Animal testing",
-            "Animal testing for cosmetics",
-            "Anonymous bank accounts",
-            "Anonymous SIM card",
-            "Baby walkers",
-            "Bail bonds",
-            "Balloon releases",
-            "Barbie doll",
-            "Barbie film",
-            "Bath salts"
+            "Alberto Scorfano",
+            "Angel (Lilo & Stitch)",
+            "Arlo",
+            "Bambi’s mother",
+            "Bagheera",
+            "Barbie"
           ]
         },
         {
-          "prompt": "Name a video game franchise with at least three games",
-          "top": "Boku no Natsuyasumi",
+          "prompt": "Name an expense that comes with owning or driving a car",
+          "top": "Splashing pedestrians ticket",
           "deep": [
-            "8 Ball",
-            "8-Bit Armies",
-            "80s Mania Wrestling",
-            "8CE Attorney",
-            "9th Dawn",
-            "99 Roses",
-            "A Bug’s Life",
-            "A Boy and His Blob",
-            "A Certain Magical Index",
-            "Ace Attorney",
-            "Age of Empires",
-            "Alan Wake",
-            "Alien",
-            "Amnesia",
-            "Anno",
-            "Ape Escape",
-            "ARK",
-            "Arkanoid"
+            "100 km/h trailer sticker",
+            "100,000-mile service",
+            "10mm socket",
+            "12-volt coffee maker",
+            "12-volt conversion",
+            "12V fridge"
           ],
           "rare": [
-            ".hack",
-            "19XX",
-            "A Plague Tale",
-            "Ace Attorney",
-            "Ace Combat",
-            "Advance Wars",
-            "AdventureQuest",
-            "AEW",
-            "After Burner",
-            "Age of Empires",
-            "Age of War",
-            "Aladdin",
-            "Alan Wake",
-            "Alex Kidd",
-            "Alien",
-            "Alien vs. Predator",
-            "Alone in the Dark",
-            "Amnesia",
-            "Animal Jam",
-            "Anno",
-            "Ape Escape",
-            "ARK",
-            "Arkanoid",
-            "Arma"
+            "12-month inspection",
+            "A/C compressor",
+            "AC service",
+            "Accessories",
+            "Accident forgiveness",
+            "Air conditioner"
           ]
         },
         {
-          "prompt": "Name a food that’s smaller than a grape (one whole piece, not cut up)",
-          "top": "Watermeal",
+          "prompt": "Name a country with no repeated letters in its name",
+          "top": "Uzbekistan",
           "deep": [
-            "African boxthorn berry",
-            "Afghan currant",
-            "Baby White Rice popcorn",
-            "Babylonian sugar"
+            "Estonia",
+            "Honduras",
+            "Maldives",
+            "Singapore",
+            "Slovenia",
+            "Suriname",
+            "Switzerland"
           ],
           "rare": [
-            "Anise seed",
-            "Apple seed",
-            "Basmati rice",
-            "Bell pepper seed"
+            "Belarus",
+            "Belgium",
+            "Bhutan",
+            "Bosnia",
+            "Brunei",
+            "Cyprus",
+            "Denmark",
+            "Ecuador"
           ]
         }
       ],
       "sources": [
         "beebom.com"
       ],
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     }
   }
 }
