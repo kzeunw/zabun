@@ -57,157 +57,168 @@
       "date": "2026-12-28"
     },
     "spotle": {
-      "status": "pending",
+      "status": "ready",
+      "number": 1704,
+      "answer": "TWICE (트와이스)",
+      "sources": [
+        "wordanswer.today",
+        "fossbytes.com"
+      ],
+      "disputed": [
+        "TWICE"
+      ],
+      "provisional": true,
       "date": "2026-12-28"
     },
     "krillion": {
       "status": "ready",
-      "number": 165,
+      "number": 166,
       "questions": [
         {
-          "prompt": "Name something that is flat and round",
-          "top": "Voyager Golden Record",
+          "prompt": "Name a country where bears live in the wild",
+          "top": "Bhutan",
           "deep": [
-            "1/16 riksdaler",
-            "1/2 centavo coin of the austral",
-            "1/2 real coin of Río de la Plata",
-            "1/2 real coin of the Córdoba province",
-            "1/2 real coin of the Entre Ríos province"
+            "Iran",
+            "Iraq",
+            "Syria",
+            "Venezuela",
+            "Myanmar",
+            "Uzbekistan"
           ],
           "rare": [
-            "Ancient coin",
-            "Antacid tablet",
-            "Anti-tank mine",
-            "Apple pie",
-            "Apple slice",
-            "Apple Watch charger"
+            "France",
+            "Italy",
+            "Spain",
+            "Poland",
+            "Nepal",
+            "Colombia"
           ]
         },
         {
-          "prompt": "Name a sign or symptom of pregnancy",
-          "top": "Red palms",
+          "prompt": "Name something with physical numbered buttons",
+          "top": "Apollo Guidance Computer",
           "deep": [
-            "Armpit soreness",
-            "Arnoux’s sign",
-            "Aversion to touch",
-            "Baby moving on a scan",
-            "Baby on an MRI",
-            "Baby’s cells in the blood"
+            "Toaster oven",
+            "Massage chair",
+            "Defibrillator",
+            "Claw machine",
+            "Bike lock",
+            "Tape recorder"
           ],
           "rare": [
-            "Abdominal separation",
-            "Acne",
-            "Amniotic sac on ultrasound",
-            "Ankle pain",
-            "Anxiety",
-            "Appetite changes"
+            "Dishwasher",
+            "Washing machine",
+            "Thermostat",
+            "Garage door opener",
+            "Intercom",
+            "Slot machine"
           ]
         },
         {
-          "prompt": "Name a word for a piece of something (like “slice”, single words only)",
-          "top": "Cabbage",
+          "prompt": "Name a movie set outside the US but still on Earth (1,000+ IMDb votes)",
+          "top": "Rams",
           "deep": [
-            "Ace",
-            "Acentric",
-            "Acinus",
-            "Acker",
-            "Acreage",
-            "Actinomere"
+            "Tsotsi",
+            "The Man Who Would Be King",
+            "The Mission",
+            "Paradise Now",
+            "Phenomena",
+            "Love Exposure"
           ],
           "rare": [
-            "Act",
-            "Allocation",
-            "Allotment",
-            "Arc",
-            "Area",
-            "Aspect"
+            "Trainspotting",
+            "The King’s Speech",
+            "Gandhi",
+            "Pan’s Labyrinth",
+            "City of God",
+            "Kung Fu Hustle"
           ]
         },
         {
-          "prompt": "Name something a social media app lets you do to someone else’s post or account (like follow it)",
-          "top": "Hide someone from your memories",
+          "prompt": "Name a job that only exists because of computers or the internet",
+          "top": "Web surfer",
           "deep": [
-            "Accept a co-host invite for an event",
-            "Accept a moderator invite",
-            "Accept a relationship request",
-            "Accept a top fan badge",
-            "Add a custom emoji pack"
+            "Chief Metaverse Officer",
+            "Search engine evaluator",
+            "VTuber producer",
+            "Play-to-earn guild manager",
+            "NFT strategist",
+            "LinkedIn ghostwriter"
           ],
           "rare": [
-            "Add flair",
-            "Add to a collection",
-            "Add to favorites",
-            "Add to close friends",
-            "Add to a playlist"
+            "SEO specialist",
+            "Blogger",
+            "Drone pilot",
+            "Prompt engineer",
+            "DevOps engineer",
+            "Ethical hacker"
           ]
         },
         {
-          "prompt": "Name a non-human character from a Disney animation or Pixar movie",
-          "top": "Ben Ali Gator",
+          "prompt": "Name a desert or mountain range",
+          "top": "Musicians Seamounts",
           "deep": [
-            "Aaron Clocker",
-            "Abel Martin",
-            "Abercrombie",
-            "Abigail Gabble",
-            "Abominable Snowman (Donald on Ice)"
+            "Cantabrian Mountains",
+            "Cambrian Mountains",
+            "Cheviot Hills",
+            "Purcell Mountains",
+            "Badain Jaran",
+            "Simi Hills"
           ],
           "rare": [
-            "Alberto Scorfano",
-            "Angel (Lilo & Stitch)",
-            "Arlo",
-            "Bambi’s mother",
-            "Bagheera",
-            "Barbie"
+            "Atacama",
+            "Namib",
+            "Taklamakan",
+            "Carpathians",
+            "Atlas Mountains",
+            "Drakensberg"
           ]
         },
         {
-          "prompt": "Name an expense that comes with owning or driving a car",
-          "top": "Splashing pedestrians ticket",
+          "prompt": "Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify",
+          "top": "Jace!",
           "deep": [
-            "100 km/h trailer sticker",
-            "100,000-mile service",
-            "10mm socket",
-            "12-volt coffee maker",
-            "12-volt conversion",
-            "12V fridge"
+            "Connie Talbot",
+            "Zoe Wees",
+            "Khea",
+            "Azahriah",
+            "Dillom",
+            "Bankrol Hayden"
           ],
           "rare": [
-            "12-month inspection",
-            "A/C compressor",
-            "AC service",
-            "Accessories",
-            "Accident forgiveness",
-            "Air conditioner"
+            "Reneé Rapp",
+            "Rema",
+            "Lola Young",
+            "Lil Tjay",
+            "NLE Choppa",
+            "Lil Tecca"
           ]
         },
         {
-          "prompt": "Name a country with no repeated letters in its name",
-          "top": "Uzbekistan",
+          "prompt": "Name something designed to be mounted on a wall or ceiling",
+          "top": "Singing fish",
           "deep": [
-            "Estonia",
-            "Honduras",
-            "Maldives",
-            "Singapore",
-            "Slovenia",
-            "Suriname",
-            "Switzerland"
+            "Aerial hoop",
+            "Surfboard rack",
+            "Stage light",
+            "Patient lift",
+            "Wall bars",
+            "Trapeze bar"
           ],
           "rare": [
-            "Belarus",
-            "Belgium",
-            "Bhutan",
-            "Bosnia",
-            "Brunei",
-            "Cyprus",
-            "Denmark",
-            "Ecuador"
+            "Hammock",
+            "Pull-up bar",
+            "Basketball hoop",
+            "Birdhouse",
+            "Neon sign",
+            "Wind chime"
           ]
         }
       ],
       "sources": [
         "beebom.com"
       ],
-      "date": "2026-12-27"
+      "date": "2026-12-28"
     }
   }
 }
