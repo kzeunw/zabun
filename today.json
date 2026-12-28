@@ -1,73 +1,64 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "games": {
     "wordle": {
       "status": "ready",
-      "number": 2017,
-      "answer": "guilt",
+      "number": 2018,
+      "answer": "sleet",
       "sources": [
         "nytimes.com"
       ],
-      "date": "2026-12-27"
+      "date": "2026-12-28"
     },
     "connections": {
       "status": "ready",
-      "number": 1295,
+      "number": 1296,
       "groups": [
         {
-          "title": "TOUGH SITUATION",
+          "title": "SMALL BIT OF LIQUID",
           "cards": [
-            "FIX",
-            "JAM",
-            "PICKLE",
-            "SCRAPE"
+            "BEAD",
+            "DROP",
+            "GLOBULE",
+            "TEAR"
           ]
         },
         {
-          "title": "SEEN AROUND A FIREPLACE",
+          "title": "THINGS SUSPENDED OVERHEAD",
           "cards": [
-            "GRATE",
-            "LOG",
-            "POKER",
-            "SCREEN"
+            "CHANDELIER",
+            "MISTLETOE",
+            "MOBILE",
+            "PIÑATA"
           ]
         },
         {
-          "title": "THINGS A DJ MIGHT DO",
+          "title": "STRUCTURAL SUPPORTS",
           "cards": [
-            "LOOP",
-            "MIX",
-            "SAMPLE",
-            "SCRATCH"
+            "BRACE",
+            "POST",
+            "STRUT",
+            "STUD"
           ]
         },
         {
-          "title": "ENDING IN BINDING MATERIALS",
+          "title": "EMBROIDERY SUPPLIES",
           "cards": [
-            "AMICABLE",
-            "EUROPE",
-            "HAYWIRE",
-            "RECORD"
+            "FABRIC",
+            "FLOSS",
+            "HOOP",
+            "NEEDLE"
           ]
         }
       ],
       "sources": [
         "nytimes.com"
       ],
-      "date": "2026-12-27"
+      "date": "2026-12-28"
     },
     "spotle": {
-      "status": "ready",
-      "number": 1703,
-      "answer": "Led Zeppelin",
-      "sources": [
-        "wordanswer.today",
-        "fossbytes.com",
-        "ggrecon.com"
-      ],
-      "disputed": [],
-      "provisional": false,
-      "date": "2026-12-27"
+      "status": "pending",
+      "date": "2026-12-28"
     },
     "krillion": {
       "status": "ready",
