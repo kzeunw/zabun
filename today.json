@@ -57,158 +57,165 @@
       "date": "2026-12-29"
     },
     "spotle": {
-      "status": "pending",
+      "status": "ready",
+      "number": 1705,
+      "answer": "Daft Punk",
+      "sources": [
+        "fossbytes.com",
+        "ggrecon.com"
+      ],
+      "disputed": [],
+      "provisional": false,
       "date": "2026-12-29"
     },
     "krillion": {
       "status": "ready",
-      "number": 166,
+      "number": 167,
       "questions": [
         {
-          "prompt": "Name a country where bears live in the wild",
-          "top": "Bhutan",
+          "prompt": "Name something that gives off light without electricity",
+          "top": "Adhesive tape",
           "deep": [
-            "Iran",
-            "Iraq",
-            "Syria",
-            "Venezuela",
-            "Myanmar",
-            "Uzbekistan"
+            "Bellatrix",
+            "Glow-in-the-dark pencil",
+            "Argand lamp",
+            "Rushlight",
+            "Tallow candle",
+            "Saturnalia candle"
           ],
           "rare": [
-            "France",
-            "Italy",
-            "Spain",
-            "Poland",
-            "Nepal",
-            "Colombia"
+            "Glowworm",
+            "Jellyfish",
+            "Aurora",
+            "Volcano",
+            "Sparkler",
+            "Kerosene lamp"
           ]
         },
         {
-          "prompt": "Name something with physical numbered buttons",
-          "top": "Apollo Guidance Computer",
+          "prompt": "Name an international brand based in Europe",
+          "top": "Caran d’Ache",
           "deep": [
-            "Toaster oven",
-            "Massage chair",
-            "Defibrillator",
-            "Claw machine",
-            "Bike lock",
-            "Tape recorder"
+            "Beiersdorf",
+            "Rocket Internet",
+            "Adyen",
+            "Criteo",
+            "Jupiler",
+            "Telia"
           ],
           "rare": [
-            "Dishwasher",
-            "Washing machine",
-            "Thermostat",
-            "Garage door opener",
-            "Intercom",
-            "Slot machine"
+            "Ericsson",
+            "Saab",
+            "Nivea",
+            "Carlsberg",
+            "Swatch",
+            "Montblanc"
           ]
         },
         {
-          "prompt": "Name a movie set outside the US but still on Earth (1,000+ IMDb votes)",
-          "top": "Rams",
+          "prompt": "Name a mental health condition",
+          "top": "Stendhal syndrome",
           "deep": [
-            "Tsotsi",
-            "The Man Who Would Be King",
-            "The Mission",
-            "Paradise Now",
-            "Phenomena",
-            "Love Exposure"
+            "Jerusalem syndrome",
+            "Clinical lycanthropy",
+            "Couvade syndrome",
+            "Koro",
+            "Ganser syndrome",
+            "Diogenes syndrome"
           ],
           "rare": [
-            "Trainspotting",
-            "The King’s Speech",
-            "Gandhi",
-            "Pan’s Labyrinth",
-            "City of God",
-            "Kung Fu Hustle"
+            "Kleptomania",
+            "Pyromania",
+            "Agoraphobia",
+            "Tourette syndrome",
+            "Hypochondria",
+            "Trichotillomania"
           ]
         },
         {
-          "prompt": "Name a job that only exists because of computers or the internet",
-          "top": "Web surfer",
+          "prompt": "Name a pro sports team with yellow in its logo",
+          "top": "Bodø/Glimt",
           "deep": [
-            "Chief Metaverse Officer",
-            "Search engine evaluator",
-            "VTuber producer",
-            "Play-to-earn guild manager",
-            "NFT strategist",
-            "LinkedIn ghostwriter"
+            "Hellas Verona",
+            "Livingston",
+            "Sparta Prague",
+            "Dynamo Kyiv",
+            "Shrewsbury Town",
+            "Club Brugge"
           ],
           "rare": [
-            "SEO specialist",
-            "Blogger",
-            "Drone pilot",
-            "Prompt engineer",
-            "DevOps engineer",
-            "Ethical hacker"
+            "Norwich City",
+            "Watford",
+            "Wolverhampton Wanderers",
+            "Villarreal",
+            "Boca Juniors",
+            "Calgary Flames"
           ]
         },
         {
-          "prompt": "Name a desert or mountain range",
-          "top": "Musicians Seamounts",
+          "prompt": "Name a restaurant chain that serves burgers",
+          "top": "Burger Chef",
           "deep": [
-            "Cantabrian Mountains",
-            "Cambrian Mountains",
-            "Cheviot Hills",
-            "Purcell Mountains",
-            "Badain Jaran",
-            "Simi Hills"
+            "Hamburger Hamlet",
+            "Next Level Burger",
+            "Kuma’s Corner",
+            "Dog Haus",
+            "Good Stuff Eatery",
+            "Father’s Office"
           ],
           "rare": [
-            "Atacama",
-            "Namib",
-            "Taklamakan",
-            "Carpathians",
-            "Atlas Mountains",
-            "Drakensberg"
+            "Fatburger",
+            "Wayback Burgers",
+            "Krystal",
+            "Fuddruckers",
+            "Jollibee",
+            "Wahlburgers"
           ]
         },
         {
-          "prompt": "Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify",
-          "top": "Jace!",
+          "prompt": "Name a chemical element with 7 or more letters",
+          "top": "Dysprosium",
           "deep": [
-            "Connie Talbot",
-            "Zoe Wees",
-            "Khea",
-            "Azahriah",
-            "Dillom",
-            "Bankrol Hayden"
+            "Actinium",
+            "Europium",
+            "Gadolinium",
+            "Neodymium",
+            "Tantalum",
+            "Tellurium"
           ],
           "rare": [
-            "Reneé Rapp",
-            "Rema",
-            "Lola Young",
-            "Lil Tjay",
-            "NLE Choppa",
-            "Lil Tecca"
+            "Antimony",
+            "Arsenic",
+            "Bismuth",
+            "Chromium",
+            "Silicon",
+            "Tungsten"
           ]
         },
         {
-          "prompt": "Name something designed to be mounted on a wall or ceiling",
-          "top": "Singing fish",
+          "prompt": "Name a country that shares a land border with Russia, China, Brazil, Germany, or the DRC",
+          "top": "Myanmar",
           "deep": [
-            "Aerial hoop",
-            "Surfboard rack",
-            "Stage light",
-            "Patient lift",
-            "Wall bars",
-            "Trapeze bar"
+            "Azerbaijan",
+            "Burundi",
+            "Suriname",
+            "Tanzania",
+            "Zambia"
           ],
           "rare": [
-            "Hammock",
-            "Pull-up bar",
-            "Basketball hoop",
-            "Birdhouse",
-            "Neon sign",
-            "Wind chime"
+            "Afghanistan",
+            "Angola",
+            "Bhutan",
+            "Laos",
+            "Norway",
+            "Uganda"
           ]
         }
       ],
       "sources": [
         "beebom.com"
       ],
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     }
   }
 }
