@@ -1,74 +1,64 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "games": {
     "wordle": {
       "status": "ready",
-      "number": 2018,
-      "answer": "sleet",
+      "number": 2019,
+      "answer": "imply",
       "sources": [
         "nytimes.com"
       ],
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     },
     "connections": {
       "status": "ready",
-      "number": 1296,
+      "number": 1297,
       "groups": [
         {
-          "title": "SMALL BIT OF LIQUID",
+          "title": "FRUITS",
           "cards": [
-            "BEAD",
-            "DROP",
-            "GLOBULE",
-            "TEAR"
+            "CHERRY",
+            "GRAPE",
+            "ORANGE",
+            "PLUM"
           ]
         },
         {
-          "title": "THINGS SUSPENDED OVERHEAD",
+          "title": "THINGS PASSED DOWN THROUGH GENERATIONS",
           "cards": [
-            "CHANDELIER",
-            "MISTLETOE",
-            "MOBILE",
-            "PIÑATA"
+            "GENE",
+            "HEIRLOOM",
+            "SURNAME",
+            "TRADITION"
           ]
         },
         {
-          "title": "STRUCTURAL SUPPORTS",
+          "title": "BEST DIRECTOR WINNING MOVIES OF THE 2010S",
           "cards": [
-            "BRACE",
-            "POST",
-            "STRUT",
-            "STUD"
+            "BIRDMAN",
+            "GRAVITY",
+            "PARASITE",
+            "ROMA"
           ]
         },
         {
-          "title": "EMBROIDERY SUPPLIES",
+          "title": "STARTING WITH COMPLAINING WORDS",
           "cards": [
-            "FABRIC",
-            "FLOSS",
-            "HOOP",
-            "NEEDLE"
+            "BEEFSTEAK",
+            "CARPET",
+            "MOANA",
+            "OBJECTIVITY"
           ]
         }
       ],
       "sources": [
         "nytimes.com"
       ],
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     },
     "spotle": {
-      "status": "ready",
-      "number": 1704,
-      "answer": "TWICE (트와이스)",
-      "sources": [
-        "wordanswer.today",
-        "fossbytes.com"
-      ],
-      "disputed": [
-        "TWICE"
-      ],
-      "provisional": true,
-      "date": "2026-12-28"
+      "status": "pending",
+      "date": "2026-12-29"
     },
     "krillion": {
       "status": "ready",
