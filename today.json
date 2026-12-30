@@ -1,72 +1,64 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "games": {
     "wordle": {
       "status": "ready",
-      "number": 2019,
-      "answer": "imply",
+      "number": 2020,
+      "answer": "timid",
       "sources": [
         "nytimes.com"
       ],
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "connections": {
       "status": "ready",
-      "number": 1297,
+      "number": 1298,
       "groups": [
         {
-          "title": "FRUITS",
+          "title": "WITHOUT",
           "cards": [
-            "CHERRY",
-            "GRAPE",
-            "ORANGE",
-            "PLUM"
+            "LACKING",
+            "MINUS",
+            "OUT OF",
+            "SANS"
           ]
         },
         {
-          "title": "THINGS PASSED DOWN THROUGH GENERATIONS",
+          "title": "VERY FAST",
           "cards": [
-            "GENE",
-            "HEIRLOOM",
-            "SURNAME",
-            "TRADITION"
+            "FURIOUS",
+            "LIGHTNING",
+            "METEORIC",
+            "SUPERSONIC"
           ]
         },
         {
-          "title": "BEST DIRECTOR WINNING MOVIES OF THE 2010S",
+          "title": "ISLE OF ___",
           "cards": [
-            "BIRDMAN",
-            "GRAVITY",
-            "PARASITE",
-            "ROMA"
+            "DOGS",
+            "MAN",
+            "SKYE",
+            "WIGHT"
           ]
         },
         {
-          "title": "STARTING WITH COMPLAINING WORDS",
+          "title": "HOMOPHONES OF TERMS FOR FEMALE ANIMALS",
           "cards": [
-            "BEEFSTEAK",
-            "CARPET",
-            "MOANA",
-            "OBJECTIVITY"
+            "DOUGH",
+            "PHILLY",
+            "TIGRIS",
+            "YOU"
           ]
         }
       ],
       "sources": [
         "nytimes.com"
       ],
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "spotle": {
-      "status": "ready",
-      "number": 1705,
-      "answer": "Daft Punk",
-      "sources": [
-        "fossbytes.com",
-        "ggrecon.com"
-      ],
-      "disputed": [],
-      "provisional": false,
-      "date": "2026-12-29"
+      "status": "pending",
+      "date": "2026-12-30"
     },
     "krillion": {
       "status": "ready",
