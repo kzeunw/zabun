@@ -57,157 +57,139 @@
       "date": "2026-12-30"
     },
     "spotle": {
-      "status": "pending",
+      "status": "ready",
+      "number": 1706,
+      "answer": "Doja Cat",
+      "sources": [
+        "wordanswer.today",
+        "fossbytes.com",
+        "ggrecon.com"
+      ],
+      "disputed": [],
+      "provisional": false,
       "date": "2026-12-30"
     },
     "krillion": {
       "status": "ready",
-      "number": 167,
+      "number": 168,
       "questions": [
         {
-          "prompt": "Name something that gives off light without electricity",
-          "top": "Adhesive tape",
+          "prompt": "Name a movie genre",
+          "top": "Ramen Western",
           "deep": [
-            "Bellatrix",
-            "Glow-in-the-dark pencil",
-            "Argand lamp",
-            "Rushlight",
-            "Tallow candle",
-            "Saturnalia candle"
+            "3D documentary",
+            "Addiction drama",
+            "Dark musical",
+            "Stunt film"
           ],
           "rare": [
-            "Glowworm",
-            "Jellyfish",
-            "Aurora",
-            "Volcano",
-            "Sparkler",
-            "Kerosene lamp"
+            "Abstract film",
+            "Buddy cop movie",
+            "Feel-good movie",
+            "Independent drama"
           ]
         },
         {
-          "prompt": "Name an international brand based in Europe",
-          "top": "Caran d’Ache",
+          "prompt": "Name a fruit or vegetable that’s red or purple on the outside",
+          "top": "Fish pepper",
           "deep": [
-            "Beiersdorf",
-            "Rocket Internet",
-            "Adyen",
-            "Criteo",
-            "Jupiler",
-            "Telia"
+            "034 avocado",
+            "Aalbes tomato",
+            "Chaabani",
+            "Kusamaki"
           ],
           "rare": [
-            "Ericsson",
-            "Saab",
-            "Nivea",
-            "Carlsberg",
-            "Swatch",
-            "Montblanc"
+            "Acai",
+            "Apricot",
+            "Habanero",
+            "Lychee"
           ]
         },
         {
-          "prompt": "Name a mental health condition",
-          "top": "Stendhal syndrome",
+          "prompt": "Name a city or town that starts with S (10,000+ residents)",
+          "top": "Spa",
           "deep": [
-            "Jerusalem syndrome",
-            "Clinical lycanthropy",
-            "Couvade syndrome",
-            "Koro",
-            "Ganser syndrome",
-            "Diogenes syndrome"
+            "Saadla",
+            "Sabaur",
+            "Sihao",
+            "Syców"
           ],
           "rare": [
-            "Kleptomania",
-            "Pyromania",
-            "Agoraphobia",
-            "Tourette syndrome",
-            "Hypochondria",
-            "Trichotillomania"
+            "Saint Ann",
+            "Seabrook",
+            "South Bronx",
+            "Sucre"
           ]
         },
         {
-          "prompt": "Name a pro sports team with yellow in its logo",
-          "top": "Bodø/Glimt",
+          "prompt": "Name a job where you check people’s IDs",
+          "top": "Speakeasy doorman",
           "deep": [
-            "Hellas Verona",
-            "Livingston",
-            "Sparta Prague",
-            "Dynamo Kyiv",
-            "Shrewsbury Town",
-            "Club Brugge"
+            "911 dispatcher",
+            "Aadhaar introducer",
+            "School greeter",
+            "Tenant screener"
           ],
           "rare": [
-            "Norwich City",
-            "Watford",
-            "Wolverhampton Wanderers",
-            "Villarreal",
-            "Boca Juniors",
-            "Calgary Flames"
+            "Accountant",
+            "Gas station manager",
+            "HR manager",
+            "Social Security clerk"
           ]
         },
         {
-          "prompt": "Name a restaurant chain that serves burgers",
-          "top": "Burger Chef",
+          "prompt": "Name a movie starring Ryan Reynolds, Ryan Gosling, Tom Cruise, Tom Holland, Jennifer Lawrence, or Jennifer Aniston",
+          "top": "Camp Cucamonga",
           "deep": [
-            "Hamburger Hamlet",
-            "Next Level Burger",
-            "Kuma’s Corner",
-            "Dog Haus",
-            "Good Stuff Eatery",
-            "Father’s Office"
+            "‘Til There Was You",
+            "Life of Crime",
+            "Rock Star",
+            "The Devil You Know"
           ],
           "rare": [
-            "Fatburger",
-            "Wayback Burgers",
-            "Krystal",
-            "Fuddruckers",
-            "Jollibee",
-            "Wahlburgers"
+            "American Hustle",
+            "Digger",
+            "Pokémon Detective Pikachu",
+            "The Big Short"
           ]
         },
         {
-          "prompt": "Name a chemical element with 7 or more letters",
-          "top": "Dysprosium",
+          "prompt": "Name something designed for people to lie down on",
+          "top": "Portaledge",
           "deep": [
-            "Actinium",
-            "Europium",
-            "Gadolinium",
-            "Neodymium",
-            "Tantalum",
-            "Tellurium"
+            "Ab Lounge",
+            "Double pillow",
+            "Gonn",
+            "Kang rug"
           ],
           "rare": [
-            "Antimony",
-            "Arsenic",
-            "Bismuth",
-            "Chromium",
-            "Silicon",
-            "Tungsten"
+            "Acupressure mat",
+            "Changing mat",
+            "Rack",
+            "X-ray table"
           ]
         },
         {
-          "prompt": "Name a country that shares a land border with Russia, China, Brazil, Germany, or the DRC",
-          "top": "Myanmar",
+          "prompt": "Name a landlocked country, state, province, or territory",
+          "top": "Highland Papua",
           "deep": [
-            "Azerbaijan",
-            "Burundi",
-            "Suriname",
-            "Tanzania",
-            "Zambia"
+            "Abia",
+            "Fizi",
+            "Herat",
+            "Koshi"
           ],
           "rare": [
-            "Afghanistan",
-            "Angola",
-            "Bhutan",
-            "Laos",
-            "Norway",
-            "Uganda"
+            "Andorra",
+            "Haryana",
+            "Vermont",
+            "West Virginia"
           ]
         }
       ],
       "sources": [
         "beebom.com"
       ],
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     }
   }
 }
