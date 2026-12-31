@@ -1,72 +1,64 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "games": {
     "wordle": {
       "status": "ready",
-      "number": 2021,
-      "answer": "shiny",
+      "number": 2022,
+      "answer": "lyric",
       "sources": [
         "nytimes.com"
       ],
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     "connections": {
       "status": "ready",
-      "number": 1299,
+      "number": 1300,
       "groups": [
         {
-          "title": "TORUS-SHAPED FOOD",
+          "title": "INVIGORATING ADJECTIVES",
           "cards": [
-            "BAGEL",
-            "CHEERIO",
-            "DONUT",
-            "ONION RING"
+            "BRIGHT",
+            "CLEAN",
+            "CRISP",
+            "FRESH"
           ]
         },
         {
-          "title": "HIT SONGS FROM 2003",
+          "title": "PARTS OF A MAP",
           "cards": [
-            "CRAZY IN LOVE",
-            "GET BUSY",
-            "HEY YA",
-            "MILKSHAKE"
+            "COMPASS",
+            "INSET",
+            "LEGEND",
+            "SCALE"
           ]
         },
         {
-          "title": "KINDS OF BLUE",
+          "title": "BUTTONS ON A STOPWATCH",
           "cards": [
-            "MIDNIGHT",
-            "POWDER",
-            "ROBIN'S EGG",
-            "ROYAL"
+            "LAP",
+            "RESET",
+            "START",
+            "STOP"
           ]
         },
         {
-          "title": "STARTING WITH DANCE EVENTS",
+          "title": "ANAGRAMS",
           "cards": [
-            "BALL DROP",
-            "DISCO FRIES",
-            "HOP TO IT",
-            "RAVE REVIEW"
+            "LEAST",
+            "SLATE",
+            "STEAL",
+            "TALES"
           ]
         }
       ],
       "sources": [
         "nytimes.com"
       ],
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     "spotle": {
-      "status": "ready",
-      "number": 1707,
-      "answer": "Machine Gun Kelly",
-      "sources": [
-        "fossbytes.com",
-        "ggrecon.com"
-      ],
-      "disputed": [],
-      "provisional": false,
-      "date": "2026-12-31"
+      "status": "pending",
+      "date": "2027-01-01"
     },
     "krillion": {
       "status": "ready",
