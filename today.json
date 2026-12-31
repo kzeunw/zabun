@@ -1,73 +1,64 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "games": {
     "wordle": {
       "status": "ready",
-      "number": 2020,
-      "answer": "timid",
+      "number": 2021,
+      "answer": "shiny",
       "sources": [
         "nytimes.com"
       ],
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     "connections": {
       "status": "ready",
-      "number": 1298,
+      "number": 1299,
       "groups": [
         {
-          "title": "WITHOUT",
+          "title": "TORUS-SHAPED FOOD",
           "cards": [
-            "LACKING",
-            "MINUS",
-            "OUT OF",
-            "SANS"
+            "BAGEL",
+            "CHEERIO",
+            "DONUT",
+            "ONION RING"
           ]
         },
         {
-          "title": "VERY FAST",
+          "title": "HIT SONGS FROM 2003",
           "cards": [
-            "FURIOUS",
-            "LIGHTNING",
-            "METEORIC",
-            "SUPERSONIC"
+            "CRAZY IN LOVE",
+            "GET BUSY",
+            "HEY YA",
+            "MILKSHAKE"
           ]
         },
         {
-          "title": "ISLE OF ___",
+          "title": "KINDS OF BLUE",
           "cards": [
-            "DOGS",
-            "MAN",
-            "SKYE",
-            "WIGHT"
+            "MIDNIGHT",
+            "POWDER",
+            "ROBIN'S EGG",
+            "ROYAL"
           ]
         },
         {
-          "title": "HOMOPHONES OF TERMS FOR FEMALE ANIMALS",
+          "title": "STARTING WITH DANCE EVENTS",
           "cards": [
-            "DOUGH",
-            "PHILLY",
-            "TIGRIS",
-            "YOU"
+            "BALL DROP",
+            "DISCO FRIES",
+            "HOP TO IT",
+            "RAVE REVIEW"
           ]
         }
       ],
       "sources": [
         "nytimes.com"
       ],
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     "spotle": {
-      "status": "ready",
-      "number": 1706,
-      "answer": "Doja Cat",
-      "sources": [
-        "wordanswer.today",
-        "fossbytes.com",
-        "ggrecon.com"
-      ],
-      "disputed": [],
-      "provisional": false,
-      "date": "2026-12-30"
+      "status": "pending",
+      "date": "2026-12-31"
     },
     "krillion": {
       "status": "ready",
