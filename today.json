@@ -57,130 +57,138 @@
       "date": "2026-12-31"
     },
     "spotle": {
-      "status": "pending",
+      "status": "ready",
+      "number": 1707,
+      "answer": "Machine Gun Kelly",
+      "sources": [
+        "fossbytes.com",
+        "ggrecon.com"
+      ],
+      "disputed": [],
+      "provisional": false,
       "date": "2026-12-31"
     },
     "krillion": {
       "status": "ready",
-      "number": 168,
+      "number": 169,
       "questions": [
         {
-          "prompt": "Name a movie genre",
-          "top": "Ramen Western",
+          "prompt": "Name something invented in the last 100 years",
+          "top": "Robot jockey",
           "deep": [
-            "3D documentary",
-            "Addiction drama",
-            "Dark musical",
-            "Stunt film"
+            ".thing file",
+            "Bar pizza",
+            "Dutch kickboxing",
+            "Folding tote"
           ],
           "rare": [
-            "Abstract film",
-            "Buddy cop movie",
-            "Feel-good movie",
-            "Independent drama"
+            "2-in-1 laptop",
+            "Auto-Tune",
+            "Gatorade",
+            "Kit Kat"
           ]
         },
         {
-          "prompt": "Name a fruit or vegetable that’s red or purple on the outside",
-          "top": "Fish pepper",
+          "prompt": "Name an animal with a one-word name ending in -er or -or",
+          "top": "Hoodwinker",
           "deep": [
-            "034 avocado",
-            "Aalbes tomato",
-            "Chaabani",
-            "Kusamaki"
+            "Ablator",
+            "Channeler",
+            "Gargler",
+            "Rojasaster"
           ],
           "rare": [
-            "Acai",
-            "Apricot",
-            "Habanero",
-            "Lychee"
+            "Birdeater",
+            "Irritator",
+            "Pinscher",
+            "Utahraptor"
           ]
         },
         {
-          "prompt": "Name a city or town that starts with S (10,000+ residents)",
-          "top": "Spa",
+          "prompt": "Name a sauce or condiment brand",
+          "top": "UFC",
           "deep": [
-            "Saadla",
-            "Sabaur",
-            "Sihao",
-            "Syców"
+            "&Sourire",
+            "100% Salsas",
+            "Dr. Oetker",
+            "David’s Garden"
           ],
           "rare": [
-            "Saint Ann",
-            "Seabrook",
-            "South Bronx",
-            "Sucre"
+            "7-Eleven",
+            "A Taste of Thai",
+            "Biscoff",
+            "Domino’s"
           ]
         },
         {
-          "prompt": "Name a job where you check people’s IDs",
-          "top": "Speakeasy doorman",
+          "prompt": "Name a TV show where the main character’s name is in the title (1,000+ IMDb votes)",
+          "top": "Oshin",
           "deep": [
-            "911 dispatcher",
-            "Aadhaar introducer",
-            "School greeter",
-            "Tenant screener"
+            "A Better Man",
+            "Aaron Stone",
+            "Being Gordon Ramsay",
+            "David Copperfield"
           ],
           "rare": [
-            "Accountant",
-            "Gas station manager",
-            "HR manager",
-            "Social Security clerk"
+            "According to Jim",
+            "Chucky",
+            "Felix the Cat",
+            "Greenleaf"
           ]
         },
         {
-          "prompt": "Name a movie starring Ryan Reynolds, Ryan Gosling, Tom Cruise, Tom Holland, Jennifer Lawrence, or Jennifer Aniston",
-          "top": "Camp Cucamonga",
+          "prompt": "Name a type of place covered in grass, trees, or other plants (like a forest or field)",
+          "top": "Stumpery",
           "deep": [
-            "‘Til There Was You",
-            "Life of Crime",
-            "Rock Star",
-            "The Devil You Know"
+            "Aapa mire",
+            "Floatingheart pond",
+            "Linear park",
+            "Pear garden"
           ],
           "rare": [
-            "American Hustle",
-            "Digger",
-            "Pokémon Detective Pikachu",
-            "The Big Short"
+            "Acacia forest",
+            "Country park",
+            "Forest tundra",
+            "Mustard field"
           ]
         },
         {
-          "prompt": "Name something designed for people to lie down on",
-          "top": "Portaledge",
+          "prompt": "Name something transparent (no liquids or gases)",
+          "top": "Prince Rupert’s drop",
           "deep": [
-            "Ab Lounge",
-            "Double pillow",
-            "Gonn",
-            "Kang rug"
+            "3D crystal puzzle",
+            "Daiquiri glass",
+            "Garment bag",
+            "Spa glass"
           ],
           "rare": [
-            "Acupressure mat",
-            "Changing mat",
-            "Rack",
-            "X-ray table"
+            "Acrylic bin",
+            "Boba cup",
+            "Fishing line",
+            "Ice sculpture"
           ]
         },
         {
-          "prompt": "Name a landlocked country, state, province, or territory",
-          "top": "Highland Papua",
+          "prompt": "Name a country still in 2026 when Germany enters 2027",
+          "top": "Cape Verde",
           "deep": [
-            "Abia",
-            "Fizi",
-            "Herat",
-            "Koshi"
+            "Antigua and Barbuda",
+            "Gambia",
+            "Liberia",
+            "Saint Vincent and the Grenadines"
           ],
           "rare": [
-            "Andorra",
-            "Haryana",
-            "Vermont",
-            "West Virginia"
+            "Bahamas",
+            "Ecuador",
+            "Ivory Coast",
+            "Saint Kitts and Nevis"
           ]
         }
       ],
       "sources": [
         "beebom.com"
       ],
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     }
   }
 }
