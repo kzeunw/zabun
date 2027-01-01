@@ -57,130 +57,139 @@
       "date": "2027-01-01"
     },
     "spotle": {
-      "status": "pending",
+      "status": "ready",
+      "number": 1708,
+      "answer": "Charlie Puth",
+      "sources": [
+        "wordanswer.today",
+        "fossbytes.com",
+        "ggrecon.com"
+      ],
+      "disputed": [],
+      "provisional": false,
       "date": "2027-01-01"
     },
     "krillion": {
       "status": "ready",
-      "number": 169,
+      "number": 170,
       "questions": [
         {
-          "prompt": "Name something invented in the last 100 years",
-          "top": "Robot jockey",
+          "prompt": "Name something that’s naturally white",
+          "top": "Honduran white bat",
           "deep": [
-            ".thing file",
-            "Bar pizza",
-            "Dutch kickboxing",
-            "Folding tote"
+            "AA mouse",
+            "Chiroderma",
+            "Corn chowder",
+            "Rock cress"
           ],
           "rare": [
-            "2-in-1 laptop",
-            "Auto-Tune",
-            "Gatorade",
-            "Kit Kat"
+            "Aioli",
+            "Comet",
+            "Fossil",
+            "Paneer"
           ]
         },
         {
-          "prompt": "Name an animal with a one-word name ending in -er or -or",
-          "top": "Hoodwinker",
+          "prompt": "Name something you wear on your hands, fingers, or wrists",
+          "top": "Papal ring",
           "deep": [
-            "Ablator",
-            "Channeler",
-            "Gargler",
-            "Rojasaster"
+            "1970s nails",
+            "Afghan mittens",
+            "Kunshi",
+            "Moroccan henna"
           ],
           "rare": [
-            "Birdeater",
-            "Irritator",
-            "Pinscher",
-            "Utahraptor"
+            "ACE bandage",
+            "Canvas gloves",
+            "Engraved bracelet",
+            "Gold watch"
           ]
         },
         {
-          "prompt": "Name a sauce or condiment brand",
-          "top": "UFC",
+          "prompt": "Name a food that’s served rolled up",
+          "top": "Nieuwjaarsrolletje",
           "deep": [
-            "&Sourire",
-            "100% Salsas",
-            "Dr. Oetker",
-            "David’s Garden"
+            "007 roll",
+            "Adam roll",
+            "Daiki roll",
+            "Kada"
           ],
           "rare": [
-            "7-Eleven",
-            "A Taste of Thai",
-            "Biscoff",
-            "Domino’s"
+            "Apple roll",
+            "Chelsea bun",
+            "Doner kebab",
+            "Masala dosa"
           ]
         },
         {
-          "prompt": "Name a TV show where the main character’s name is in the title (1,000+ IMDb votes)",
-          "top": "Oshin",
+          "prompt": "Name one of the 50 largest countries in the world by area",
+          "top": "South Sudan",
           "deep": [
-            "A Better Man",
-            "Aaron Stone",
-            "Being Gordon Ramsay",
-            "David Copperfield"
+            "Botswana",
+            "Central African Republic",
+            "Mozambique",
+            "Yemen"
           ],
           "rare": [
-            "According to Jim",
-            "Chucky",
-            "Felix the Cat",
-            "Greenleaf"
+            "Afghanistan",
+            "Chad",
+            "Iran",
+            "Turkey"
           ]
         },
         {
-          "prompt": "Name a type of place covered in grass, trees, or other plants (like a forest or field)",
-          "top": "Stumpery",
+          "prompt": "Name a dog breed that weighs under 25 pounds (11 kg) on average",
+          "top": "Dandie Dinmont Terrier",
           "deep": [
-            "Aapa mire",
-            "Floatingheart pond",
-            "Linear park",
-            "Pear garden"
+            "Affen Tzu",
+            "Boston Spaniel",
+            "Foodle",
+            "Lhasa Coton"
           ],
           "rare": [
-            "Acacia forest",
-            "Country park",
-            "Forest tundra",
-            "Mustard field"
+            "Basenji",
+            "Frenchton",
+            "Japanese Spitz",
+            "Morkie"
           ]
         },
         {
-          "prompt": "Name something transparent (no liquids or gases)",
-          "top": "Prince Rupert’s drop",
+          "prompt": "Name a holiday celebrated anywhere in the world in January, February, March, or April",
+          "top": "Nyepi",
           "deep": [
-            "3D crystal puzzle",
-            "Daiquiri glass",
-            "Garment bag",
-            "Spa glass"
+            "2A Day",
+            "50 Nights of Lights",
+            "Aarya Diwas",
+            "Saint Ansgar’s Day"
           ],
           "rare": [
-            "Acrylic bin",
-            "Boba cup",
-            "Fishing line",
-            "Ice sculpture"
+            "Akshaya Tritiya",
+            "Alien Day",
+            "Clean Monday",
+            "Easter Week"
           ]
         },
         {
-          "prompt": "Name a country still in 2026 when Germany enters 2027",
-          "top": "Cape Verde",
+          "prompt": "Name a 3+ letter word using only the letters in “HAPPY NEW YEAR” (letters can repeat)",
+          "top": "yawp",
           "deep": [
-            "Antigua and Barbuda",
-            "Gambia",
-            "Liberia",
-            "Saint Vincent and the Grenadines"
+            "aaaah",
+            "hyphae",
+            "panya",
+            "raree"
           ],
           "rare": [
-            "Bahamas",
-            "Ecuador",
-            "Ivory Coast",
-            "Saint Kitts and Nevis"
+            "earner",
+            "eeew",
+            "hyena",
+            "weary"
           ]
         }
       ],
       "sources": [
         "beebom.com"
       ],
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     }
   }
 }
