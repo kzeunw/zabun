@@ -1,65 +1,65 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "games": {
     "wordle": {
       "status": "ready",
-      "number": 2022,
-      "answer": "lyric",
+      "number": 2023,
+      "answer": "corps",
       "sources": [
         "nytimes.com"
       ],
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     "connections": {
       "status": "ready",
-      "number": 1300,
+      "number": 1301,
       "groups": [
         {
-          "title": "INVIGORATING ADJECTIVES",
+          "title": "FLUB",
           "cards": [
-            "BRIGHT",
-            "CLEAN",
-            "CRISP",
-            "FRESH"
+            "BLOW",
+            "BOBBLE",
+            "BUMBLE",
+            "MUFF"
           ]
         },
         {
-          "title": "PARTS OF A MAP",
+          "title": "KINDS OF JARS",
           "cards": [
-            "COMPASS",
-            "INSET",
-            "LEGEND",
-            "SCALE"
+            "COOKIE",
+            "MASON",
+            "SWEAR",
+            "TIP"
           ]
         },
         {
-          "title": "BUTTONS ON A STOPWATCH",
+          "title": "WOODWORKING TRADES",
           "cards": [
-            "LAP",
-            "RESET",
-            "START",
-            "STOP"
+            "CARPENTER",
+            "COOPER",
+            "JOINER",
+            "LUTHIER"
           ]
         },
         {
-          "title": "ANAGRAMS",
+          "title": "___MOON GETAWAYS",
           "cards": [
-            "LEAST",
-            "SLATE",
-            "STEAL",
-            "TALES"
+            "BABY",
+            "BUDDY",
+            "HONEY",
+            "MINI"
           ]
         }
       ],
       "sources": [
         "nytimes.com"
       ],
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     "spotle": {
       "status": "ready",
-      "number": 1708,
-      "answer": "Charlie Puth",
+      "number": 1709,
+      "answer": "Lil Wayne",
       "sources": [
         "wordanswer.today",
         "fossbytes.com",
@@ -67,129 +67,129 @@
       ],
       "disputed": [],
       "provisional": false,
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     "krillion": {
       "status": "ready",
-      "number": 170,
+      "number": 171,
       "questions": [
         {
-          "prompt": "Name something that’s naturally white",
-          "top": "Honduran white bat",
+          "prompt": "Name something you can ride that doesn’t have a motor",
+          "top": "Wok sled",
           "deep": [
-            "AA mouse",
-            "Chiroderma",
-            "Corn chowder",
-            "Rock cress"
+            "2+1 surfboard",
+            "African elephant",
+            "Daysailer",
+            "Mandarin’s boat"
           ],
           "rare": [
-            "Aioli",
-            "Comet",
-            "Fossil",
-            "Paneer"
+            "Air mattress",
+            "Giant slide",
+            "Longboard",
+            "Yak"
           ]
         },
         {
-          "prompt": "Name something you wear on your hands, fingers, or wrists",
-          "top": "Papal ring",
+          "prompt": "Name a problem people have with their hair or skin",
+          "top": "Fiddler’s neck",
           "deep": [
-            "1970s nails",
-            "Afghan mittens",
-            "Kunshi",
-            "Moroccan henna"
+            "Chappa",
+            "Dercum’s disease",
+            "Surfer’s knots",
+            "Vaccine rash"
           ],
           "rare": [
-            "ACE bandage",
-            "Canvas gloves",
-            "Engraved bracelet",
-            "Gold watch"
+            "Acne cosmetica",
+            "Chickenpox scars",
+            "Dirty hair",
+            "Jellyfish sting"
           ]
         },
         {
-          "prompt": "Name a food that’s served rolled up",
-          "top": "Nieuwjaarsrolletje",
+          "prompt": "Name a one-word animal that starts with a vowel",
+          "top": "Olm",
           "deep": [
-            "007 roll",
-            "Adam roll",
-            "Daiki roll",
-            "Kada"
+            "Aama",
+            "Eri",
+            "Ono",
+            "Unionoid"
           ],
           "rare": [
-            "Apple roll",
-            "Chelsea bun",
-            "Doner kebab",
-            "Masala dosa"
+            "Aardwolf",
+            "Ewe",
+            "Isopod",
+            "Oyster"
           ]
         },
         {
-          "prompt": "Name one of the 50 largest countries in the world by area",
-          "top": "South Sudan",
+          "prompt": "Name a TV show that’s still running (including shows between seasons, 1,000+ IMDb votes)",
+          "top": "Old Enough!",
           "deep": [
-            "Botswana",
-            "Central African Republic",
-            "Mozambique",
-            "Yemen"
+            "100 Foot Wave",
+            "Allegiance",
+            "Dubai Bling",
+            "Good American Family"
           ],
           "rare": [
-            "Afghanistan",
-            "Chad",
-            "Iran",
-            "Turkey"
+            "60 Minutes",
+            "Bigg Boss",
+            "Dig",
+            "Girls"
           ]
         },
         {
-          "prompt": "Name a dog breed that weighs under 25 pounds (11 kg) on average",
-          "top": "Dandie Dinmont Terrier",
+          "prompt": "Name a piece of sports equipment that isn’t a ball (no esports or board games)",
+          "top": "Baseball rubbing mud",
           "deep": [
-            "Affen Tzu",
-            "Boston Spaniel",
-            "Foodle",
-            "Lhasa Coton"
+            "360 rig",
+            "Babka",
+            "Karate bag",
+            "Putter grip"
           ],
           "rare": [
-            "Basenji",
-            "Frenchton",
-            "Japanese Spitz",
-            "Morkie"
+            "Agility ladder",
+            "Archery glove",
+            "Chalk",
+            "Foothold"
           ]
         },
         {
-          "prompt": "Name a holiday celebrated anywhere in the world in January, February, March, or April",
-          "top": "Nyepi",
+          "prompt": "Name a city with a three-syllable name (10,000+ residents)",
+          "top": "Hartlepool",
           "deep": [
-            "2A Day",
-            "50 Nights of Lights",
-            "Aarya Diwas",
-            "Saint Ansgar’s Day"
+            "A Yun Pa",
+            "Cabañas",
+            "Gernika",
+            "Rogerstone"
           ],
           "rare": [
-            "Akshaya Tritiya",
-            "Alien Day",
-            "Clean Monday",
-            "Easter Week"
+            "Adelaide",
+            "Djibouti",
+            "Harare",
+            "Lebanon"
           ]
         },
         {
-          "prompt": "Name a 3+ letter word using only the letters in “HAPPY NEW YEAR” (letters can repeat)",
-          "top": "yawp",
+          "prompt": "Name a musical instrument you don’t blow into to play",
+          "top": "Great Stalacpipe Organ",
           "deep": [
-            "aaaah",
-            "hyphae",
-            "panya",
-            "raree"
+            "20-string koto",
+            "Caress",
+            "Duo guitar",
+            "Rasp"
           ],
           "rare": [
-            "earner",
-            "eeew",
-            "hyena",
-            "weary"
+            "5-string bass",
+            "Bandura",
+            "Harmonium",
+            "Pots and pans"
           ]
         }
       ],
       "sources": [
         "beebom.com"
       ],
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     }
   }
 }
